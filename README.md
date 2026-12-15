@@ -15,4 +15,6 @@ I'm a final-year student at COMSATS University Islamabad, Abbottabad Campus, bas
 - **[Real estate AI enquiry assistant](https://github.com/umar-1432/real-estate-ai-assistant).** A working demo of a property-search chat assistant with viewing bookings and lead capture. Runs in the browser.
 - **Proactive AI.** Final-year team project with Zoraiz Khan, Naima Imtiaz and Ilyas Khan: a desktop IDE where you can ask an AI about your code, review every change it proposes, and draft LaTeX documentation from your own project files.
 
-<!-- Contact: add your email or LinkedIn here before making this public. -->
+## Contact
+
+Email: [umk.421@gmail.com](mailto:umk.421@gmail.com)
